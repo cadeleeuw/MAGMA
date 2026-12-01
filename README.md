@@ -56,7 +56,7 @@ Gene locations for protein-coding genes were obtained from the NCBI site. Locati
 
 ## Reference data
 
-Reference data files are created from Phase 3 of 1,000 Genomes, and can be found [here](https://zenodo.org/records/24716621). The SNP locations in the data are in reference to human genome Build 37. An additional file with definitions of the sub-populations is available as well, which can be used to extract specific sub-populations from the 1,000 Genomes data files. Data-specific SNP synonym files are included with the data.
+Reference data files are created from Phase 3 of 1,000 Genomes, split by population, and can be found [here](https://zenodo.org/records/24716621). The SNP locations in the data are in reference to human genome Build 37. An additional file with definitions of the sub-populations is available as well, which can be used to extract specific sub-populations from the 1,000 Genomes data files. Data-specific SNP synonym files are included with the data.
 
 
 ## Original version (v1.0)
