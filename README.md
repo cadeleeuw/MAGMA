@@ -32,15 +32,15 @@ A log of all the major changes in the latest version can be found [here](CHANGEL
 ### MAGMA v1.10 (updated 10/01/2022)
 | Operating system | Compiler | Link |
 | --- | --- | --- |
-| Linux (Debian, 64 bits) | Intel / icpc | Download |
-| Linux (Debian, 64 bits, static linking) | Intel / icpc | Download |
-| Windows (64 bits, static linking) | MinGW-w64 | Download |
-| Mac OS (64 bits) | g++ | Download |
-| Source code | – | Download |
+| Linux (Debian, 64 bits) | Intel / icpc | [Download](program/magma_v1.10.zip) |
+| Linux (Debian, 64 bits, static linking) | Intel / icpc | [Download](program/magma_v1.10_static.zip) |
+| Windows (64 bits, static linking) | MinGW-w64 | [Download](program/magma_v1.10_win.zip) |
+| Mac OS (64 bits) | g++ | [Download](program/magma_v1.10_mac.zip) |
+| Source code | – | [Download](program/magma_v1.10_source.zip) |
 
-Older versions of MAGMA can be found here. When you download MAGMA, we request that you subscribe to the (low-traffic) [mailing list](mailto:c.a.de.leeuw@vu.nl?subject=magma-mailing-list) as well. This will keep you informed of any updates to the program and auxiliary files.
+Older versions of MAGMA can be found [here](program). When you download MAGMA, we request that you subscribe to the (low-traffic) [mailing list](mailto:c.a.de.leeuw@vu.nl?subject=magma-mailing-list) as well. This will keep you informed of any updates to the program and auxiliary files.
 
-Supporting R scripts and documentation for performing post-hoc QC of gene set and interaction analysis results can be downloaded here.
+Supporting R scripts and documentation for performing post-hoc QC of gene set and interaction analysis results can be downloaded [here](auxiliary/posthoc_qc.zip).
 
 
 ## Gene location files (updated 19/09/2018)
