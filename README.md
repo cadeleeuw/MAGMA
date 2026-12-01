@@ -1,1 +1,22 @@
 # MAGMA
+
+## Documentation
+
+The manual can be downloaded here. An additional brief overview of conditional, joint and interaction modelling can be found here. Note: the SNP-wise Mean model has been updated in version 1.08 of MAGMA, changing the test statistic used and the way the corresponding p-value is computed. Details on this change are outlined here.
+
+The primary publication for MAGMA is:
+
+> De Leeuw C, Mooij J, Heskes T, Posthuma D (2015): **MAGMA: Generalized gene-set analysis of GWAS data.** PLoS Comput Biol 11(4): e1004219. doi:10.1371/journal.pcbi.1004219 ([link](http://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1004219))
+
+When using MAGMA, please refer to this paper.
+
+An in-depth statistical view of gene-set analysis in general can be found here:
+
+> de Leeuw C, Neale BM, Heskes T, Posthuma D (2016): **The statistical properties of gene-set analysis.** Nat Rev Genet 17(6): 353-64. doi:10.1038/nrg.2016.29 ([link](https://www.nature.com/articles/nrg.2016.29))
+
+A detailed workflow and guideline for conditional, joint and interaction gene-set and gene property analyis can be found in this paper:
+
+> de Leeuw C, Stringer S, Dekkers IA, Heskes T, Posthuma D (2018): **Conditional and interaction gene-set analysis reveals novel function pathways for blood pressure.** Nat Commun 9(1): 3768. doi:10.1038/s41467-018-06022-6 ([link](https://www.nature.com/articles/s41467-018-06022-6))
+
+For questions, comments, feedback and feature requests, contact [Christiaan de Leeuw](mailto:c.a.de.leeuw@vu.nl). To be kept informed about important program updates, you can also send an email to join the (low-traffic) [mailing list](mailto:c.a.de.leeuw@vu.nl?subject=magma-mailing-list).
+
