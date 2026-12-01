@@ -2,7 +2,7 @@
 
 ## Documentation
 
-The manual can be downloaded here. An additional brief overview of conditional, joint and interaction modelling can be found here. Note: the SNP-wise Mean model has been updated in version 1.08 of MAGMA, changing the test statistic used and the way the corresponding p-value is computed. Details on this change are outlined here.
+The manual can be downloaded [here](documentation/manual_v1.10.pdf). An additional brief overview of conditional, joint and interaction modelling can be found [here](documentation/models_qc_v1.07a.pdf). Note: the SNP-wise Mean model has been updated in version 1.08 of MAGMA, changing the test statistic used and the way the corresponding p-value is computed. Details on this change are outlined [here](documentation/snpwise_model_update.pdf).
 
 The primary publication for MAGMA is:
 
