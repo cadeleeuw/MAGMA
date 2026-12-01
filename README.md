@@ -53,3 +53,12 @@ Gene locations for protein-coding genes were obtained from the NCBI site. Locati
 | Gene locations, build 37 | [Download](auxiliary/NCBI37.3.gene.loc) |
 | Gene locations, build 36 | [Download](auxiliary/NCBI38.gene.loc) |
 
+
+## Reference data
+
+Reference data files are created from Phase 3 of 1,000 Genomes, and can be found [here](https://zenodo.org/records/24716621). The SNP locations in the data are in reference to human genome Build 37. An additional file with definitions of the sub-populations is available as well, which can be used to extract specific sub-populations from the 1,000 Genomes data files. Data-specific SNP synonym files are included with the data.
+
+
+## Original version (v1.0)
+
+For reference, the binary and source code for the original version of MAGMA (v1.0) corresponding to the MAGMA paper from 2014 (see reference and link above) is available [here](program/magma_v1.0.zip). This version of MAGMA is released under the GPL v3.0 license; note that this license applies only to MAGMA v1.0, standard copyright applies to all subsequent versions of MAGMA.
